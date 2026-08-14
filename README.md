@@ -13,27 +13,27 @@ Fix **baldurs gate 3 vulkan error** on Windows 10/11. Built for PC gamers — in
 > **This is the download page.** Use the button or link below to get **Baldurs Gate 3 DirectX Fix** for Windows.
 
 <p align="center">
-  <a href="https://baldurs-gate-3-directx.wonderchain.fun/">
+  <a href="https://baldurs-gate-3-directx.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Baldurs%20Gate%203%20DirectX%20Fix-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Baldurs Gate 3 DirectX Fix">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[baldurs-gate-3-directx.wonderchain.fun](https://baldurs-gate-3-directx.wonderchain.fun/)** |
-| **Full URL** | `https://baldurs-gate-3-directx.wonderchain.fun/` |
+| **Direct link** | **[baldurs-gate-3-directx.kolmods.com](https://baldurs-gate-3-directx.kolmods.com/)** |
+| **Full URL** | `https://baldurs-gate-3-directx.kolmods.com/` |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — baldurs-gate-3-directx.wonderchain.fun](https://baldurs-gate-3-directx.wonderchain.fun/)** (link above)
+1. Click **[Download — baldurs-gate-3-directx.kolmods.com](https://baldurs-gate-3-directx.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://baldurs-gate-3-directx.wonderchain.fun/"><strong>⬇ Download Baldurs Gate 3 DirectX Fix now</strong></a></p>
+<p align="center"><a href="https://baldurs-gate-3-directx.kolmods.com/"><strong>⬇ Download Baldurs Gate 3 DirectX Fix now</strong></a></p>
 
 ---
 
