@@ -14,13 +14,13 @@ Fix **baldurs gate 3 vulkan error** on Windows 10/11. Built for PC gamers — in
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://wfduvpmhmoj.seravox.icu/)** |
+| **Direct link** | **[Link](https://tuoaeujqvkm.crinisvita.com/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://wfduvpmhmoj.seravox.icu/)** in your browser
+1. Open **[Install](https://tuoaeujqvkm.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
